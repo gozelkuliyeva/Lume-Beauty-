@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | Lume Beauty</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .iletisim {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 40px;
+            background-color: #f3efe8;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .iletisim-kutular {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .iletisim-kutu {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 30px auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #222;
+            color: white;
+            padding: 12px 35px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html">← Ana Sayfaya Dön</a>
+
+    <div class="iletisim">
+
+        <h1>İletişim</h1>
+        <p>Sorularınız, önerileriniz ve görüşleriniz bizim için değerli.</p>
+
+        <div class="iletisim-kutular">
+
+            <div class="iletisim-kutu">
+                <h3>E-posta</h3>
+                <p>info@lumebeauty.example</p>
+            </div>
+
+            <div class="iletisim-kutu">
+                <h3>Çalışma Saatleri</h3>
+                <p>Pazartesi - Cumartesi</p>
+                <p>09.00 - 18.00</p>
+            </div>
+
+            <div class="iletisim-kutu">
+                <h3>Konum</h3>
+                <p>Kocaeli, Türkiye</p>
+            </div>
+
+        </div>
+
+        <h2 style="margin-top:40px;">Bize Ulaşın</h2>
+
+        <form onsubmit="event.preventDefault(); alert('Form başarıyla dolduruldu.');">
+
+            <input type="text" placeholder="Adınız Soyadınız" required>
+
+            <input type="email" placeholder="E-posta Adresiniz" required>
+
+            <input type="text" placeholder="Konu" required>
+
+            <textarea rows="5" placeholder="Mesajınız" required></textarea>
+
+            <button type="submit">Mesaj Gönder</button>
+
+        </form>
+
+    </div>
+<div style="text-align:center; padding:30px;">
+    <h2>Konumumuz</h2>
+
+    <iframe
+        src="https://maps.google.com/maps?q=Izmit,Kocaeli,Turkey&output=embed"
+        width="100%"
+        height="350"
+        style="border:0; border-radius:12px;"
+        loading="lazy">
+    </iframe>
+</div>
+<footer id="footer" class="mt-5">
+  <div style="text-align:center; padding:20px;">
+    <a href="admin.html">Yönetici Paneli</a>
+    <span> | </span>
+    <a href="istatistik.html">Sayılarla Lume Beauty</a>
+</div>
+    <div class="container">
+      <div class="row d-flex flex-wrap justify-content-between py-5">
+        <div class="col-md-3 col-sm-6">
+          <div class="footer-menu footer-menu-001">
+            <div class="footer-intro mb-4">
+              <a href="index.html">
+                <h3 style="font-size: 25px;">LUME BEAUTY</h3>
+              </a>
+            </div>
+            <p>Güzelliğin her haline ilham veren Lume Beauty ile makyaj ve bakım dünyasını keşfet. Kendi ışıltını yansıt.</p>
+            <div class="social-links">
+              <ul class="list-unstyled d-flex flex-wrap gap-3">
+                <li>
+                  <a href="#" class="text-secondary">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                      <use xlink:href="#facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="text-secondary">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                      <use xlink:href="#twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="text-secondary">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                      <use xlink:href="#youtube"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="text-secondary">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                      <use xlink:href="#pinterest"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="text-secondary">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                      <use xlink:href="#instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="footer-menu footer-menu-002">
+            <h5 class="widget-title text-uppercase mb-4">Hızlı Bağlantılar </h5>
+            <ul class="menu-list list-unstyled text-uppercase border-animation-left fs-6">
+              <li class="menu-item">
+                <a href="index.html" class="item-anchor">Ana Sayfa</a>
+              </li>
+              <li class="menu-item">
+                <a href="index.html" class="item-anchor">Hakkımızda</a>
+              </li>
+              <li class="menu-item">
+                <a href="blog.html" class="item-anchor">Ürünler</a>
+              </li>
+              <li class="menu-item">
+                <a href="styles.html" class="item-anchor">Kampanyalar</a>
+              </li>
+              <li class="menu-item">
+                <a href="#" class="item-anchor">İletişim</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="footer-menu footer-menu-003">
+            <h5 class="widget-title text-uppercase mb-4">Müşteri Hizmetleri</h5>
+            <ul class="menu-list list-unstyled text-uppercase border-animation-left fs-6">
+              <li class="menu-item">
+                <a href="#" class="item-anchor">Sipariş Takibi</a>
+              </li>
+              <li class="menu-item">
+                <a href="#" class="item-anchor">İade ve Değişim</a>
+              </li>
+              <li class="menu-item">
+                <a href="#" class="item-anchor">Kargo ve Teslimat</a>
+              </li>
+              <li class="menu-item">
+                <a href="#" class="item-anchor">Bize Ulaşın</a>
+              </li>
+              <li class="menu-item">
+                <a href="#" class="item-anchor">Ödeme Seçenekleri</a>
+              </li>
+              <li class="menu-item">
+                <a href="index.html" class="item-anchor">Sıkça Sorulan Sorular</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+          <div class="footer-menu footer-menu-004 border-animation-left">
+            <h5 class="widget-title text-uppercase mb-4">İletişim</h5>
+            <p> Soru ve önerileriniz için bize ulaşabilirsiniz  </p>
+            <p>E-posta: info@lumebeauty.example </p>
+            <p>Yardıma mı ihtiyacınız var? Sizlere destek olmaktan mutluluk duyarız</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="border-top py-4">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 d-flex flex-wrap">
+            <div class="shipping">
+              <span>Kargo:</span>
+              <img src="images/arct-icon.png" alt="icon">
+              <img src="images/dhl-logo.png" alt="icon">
+            </div>
+            <div class="payment-option ms-3">
+              <span>Ödeme Seçenekleri:</span>
+              <img src="images/visa-card.png" alt="card">
+              <img src="images/master-card.png" alt="card">
+            </div>
+          </div>
+          <div class="col-md-6 text-end">
+           <p>© 2026 Lume Beauty. Tüm hakları saklıdır.
+  Tasarım: <a href="https://templatesjungle.com">TemplatesJungle</a>
+  | <a href="https://themewagon.com">ThemeWagon</a>
+</p>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

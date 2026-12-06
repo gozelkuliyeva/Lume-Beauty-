@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeni Koleksiyon | Lume Beauty</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #faf7f2;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+            background-color: white;
+        }
+
+        header a {
+            color: #702d35;
+            text-decoration: none;
+            font-size: 28px;
+            letter-spacing: 4px;
+        }
+
+        .baslik {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            color: #702d35;
+        }
+
+        .urunler {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        .urun {
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .urun img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .urun h3 {
+            font-weight: normal;
+            font-size: 20px;
+        }
+
+        .fiyat {
+            color: #702d35;
+            font-size: 19px;
+        }
+
+        .buton {
+            display: inline-block;
+            background-color: #702d35;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        .buton:hover {
+            background-color: #492027;
+        }
+
+        .geri {
+            text-align: center;
+            margin: 40px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #702d35;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">LUME BEAUTY</a>
+    </header>
+
+    <div class="baslik">
+        <h1>Yeni Koleksiyon</h1>
+        <p>Güzelliğine zarif bir dokunuş katacak özel ürünlerimizi keşfet.</p>
+    </div>
+
+    <div class="urunler">
+
+        <div class="urun">
+            <img src="images/kadinparfum.png" alt="Kadın Parfümü">
+            <h3>Kadın Parfümü</h3>
+            <p class="fiyat">850 TL</p>
+            <a href="urun-detay.html?urun=parfum" class="buton">
+                Ürünü İncele
+            </a>
+        </div>
+
+        <div class="urun">
+            <img src="images/matruj.png" alt="Kadife Mat Ruj">
+            <h3>Kadife Mat Ruj</h3>
+            <p class="fiyat">320 TL</p>
+            <a href="urun-detay.html?urun=ruj" class="buton">
+                Ürünü İncele
+            </a>
+        </div>
+
+        <div class="urun">
+            <img src="images/yuzserumu.png" alt="C Vitamini Yüz Serumu">
+            <h3>C Vitamini Yüz Serumu</h3>
+            <p class="fiyat">350 TL</p>
+            <a href="yuz-serumu.html" class="buton">
+                Ürünü İncele
+            </a>
+        </div>
+
+        <div class="urun">
+            <img src="images/likitallik.png" alt="Likit Allık">
+            <h3>Likit Allık</h3>
+            <p class="fiyat">280 TL</p>
+            <a href="urun-detay.html?urun=allik" class="buton">
+                Ürünü İncele
+            </a>
+        </div>
+
+    </div>
+
+    <div class="geri">
+        <a href="index.html" class="buton">
+            Alışverişe Devam Et
+        </a>
+    </div>
+
+    <footer>
+        © 2026 Lume Beauty | Tüm Hakları Saklıdır.
+    </footer>
+
+</body>
+</html>

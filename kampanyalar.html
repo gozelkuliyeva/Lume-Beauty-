@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampanyalar | Lume Beauty</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .kampanyalar {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .kampanya-kutular {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .kampanya {
+            width: 280px;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .kampanya h2 {
+            font-size: 40px;
+        }
+
+        .kampanya h3 {
+            font-size: 23px;
+        }
+
+        .kampanya a {
+            display: inline-block;
+            background-color: #222;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html">← Ana Sayfaya Dön</a>
+
+    <div class="kampanyalar">
+
+        <h1>Kampanyalar</h1>
+
+        <p>Güzelliğine özel fırsatları keşfet!</p>
+
+        <div class="kampanya-kutular">
+
+            <div class="kampanya" style="background-color:#e8dfd3;">
+                <h2>%20</h2>
+                <h3>Makyaj Fırsatları</h3>
+                <p>Seçili makyaj ürünlerinde %20 indirim.</p>
+                <a href="makyaj.html">Ürünleri Keşfet</a>
+            </div>
+
+            <div class="kampanya" style="background-color:#dcebf2;">
+                <h2>%15</h2>
+                <h3>Cilt Bakım Fırsatı</h3>
+                <p>Seçili cilt bakım ürünlerinde %15 indirim.</p>
+                <a href="cilt-bakimi.html">Ürünleri Keşfet</a>
+            </div>
+
+            <div class="kampanya" style="background-color:#e5dff0;">
+                <h2>%25</h2>
+                <h3>Parfüm Fırsatları</h3>
+                <p>Seçili parfümlerde %25 indirim.</p>
+                <a href="parfum.html">Ürünleri Keşfet</a>
+            </div>
+<div class="kampanya" style="background-color:#dce8df;">
+    <h2>%30</h2>
+    <h3>Saç Bakım Fırsatı</h3>
+    <p>Seçili saç bakım ürünlerinde %30 indirim.</p>
+    <a href="sac-bakimi.html">Ürünleri Keşfet</a>
+</div>
+
+<div class="kampanya" style="background-color:#f2e6cf;">
+    <h2>%10</h2>
+    <h3>Vücut Bakım Fırsatı</h3>
+    <p>Seçili vücut bakım ürünlerinde %10 indirim.</p>
+    <a href="vucut-bakimi.html">Ürünleri Keşfet</a>
+</div>
+        </div>
+
+    </div>
+<dialog id="kampanyaModal" style="border:0; border-radius:15px; padding:30px;">
+    <h2 id="modalBaslik"></h2>
+    <p id="modalIcerik"></p>
+    <a id="modalLink">Ürünleri Keşfet</a>
+    <button onclick="document.getElementById('kampanyaModal').close()">
+        Kapat
+    </button>
+</dialog>
+
+<script>
+document.querySelectorAll(".kampanya").forEach(function(kutu, i) {
+    const tarih = document.createElement("p");
+    tarih.textContent = (6-i) + " Aralık 2026";
+    kutu.prepend(tarih);
+
+    const link = kutu.querySelector("a");
+    const adres = link.getAttribute("href");
+
+    link.textContent = "Kampanya Detayı";
+
+    link.addEventListener("click", function(e) {
+        e.preventDefault();
+
+        document.getElementById("modalBaslik").textContent =
+            kutu.querySelector("h3").textContent;
+
+        document.getElementById("modalIcerik").textContent =
+            kutu.querySelectorAll("p")[1].textContent;
+
+        document.getElementById("modalLink").href = adres;
+
+        document.getElementById("kampanyaModal").showModal();
+    });
+});
+</script>
+</body>
+</html>
