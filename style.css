@@ -1644,3 +1644,30 @@ a.btn-link.text-light:after {
 .navbar .navbar-nav {
     gap: 10px !important;
 }
+
+@media (min-width: 992px) {
+  #offcanvasNavbar .navbar-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    gap: 18px !important;
+    padding: 0;
+    margin: 0;
+  }
+
+  #offcanvasNavbar .nav-item {
+    list-style: none !important;
+  }
+
+  #offcanvasNavbar .nav-item::marker {
+    content: "";
+  }
+
+  #offcanvasNavbar .nav-link {
+    font-size: 19px !important;
+    font-weight: 500;
+    padding: 8px 5px !important;
+    white-space: nowrap;
+  }
+}

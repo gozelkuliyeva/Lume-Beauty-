@@ -11,10 +11,9 @@
   <meta name="author" content="TemplatesJungle">
   <meta name="keywords" content="kozmetik,makyaj,cilt bakımı,güzellik">
   <meta name="description" content="Lume Beauty kozmetik,makyaj ve cilt bakım ürünleri mağazası.">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+ <link rel="stylesheet" href="css/bootstrap.min.css">
   <link rel="stylesheet" type="text/css" href="css/vendor.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
   <link rel="stylesheet" type="text/css" href="style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -194,7 +193,7 @@
     </div>
   </div>
 
-  <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasCart" aria-labelledby="My Cart">
+  <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasCart" aria-label="Sepetim">
     <div class="offcanvas-header justify-content-center">
       <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
     </div>
@@ -236,7 +235,10 @@
       </div>
     </div>
   </div>
-<nav class="navbar navbar-expand-lg bg-light text-uppercase fs-6 p-3 border-bottom align-items-center"></nav>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasFavorites" aria-label="Favoriler">
+<div class="offcanvas-header"><h4>Favorilerim</h4><button class="btn-close" data-bs-dismiss="offcanvas" aria-label="Kapat"></button></div>
+<div class="offcanvas-body"><ul class="list-group" id="favoriteList"></ul></div></div>
+<nav class="navbar navbar-expand-lg bg-light text-uppercase fs-6 p-3 border-bottom align-items-center">
     <div class="container-fluid">
       <div class="row justify-content-between align-items-center w-100">
 
@@ -261,7 +263,7 @@
             </div>
 
             <div class="offcanvas-body">
-              <ul class="navbar-nav justify-content-end flex-grow-1 gap-1 gap-md-5 pe-3">
+              <ul class="navbar-nav d-flex flex-lg-row flex-wrap align-items-lg-center gap-3 list-unstyled m-0">
                 <li class="nav-item">
                   <a class="nav-link active " href="index.html">Ana Sayfa</a> 
             
@@ -349,7 +351,7 @@
         <div class="col-3 col-lg-auto">
           <ul class="list-unstyled d-flex m-0">
             <li class="d-none d-lg-block">
-              <a href="index.html" class="text-uppercase mx-3">Favoriler <span class="wishlist-count">(0)</span>
+              <a href="index.html" class="text-uppercase mx-3" data-bs-toggle="offcanvas" data-bs-target="#offcanvasFavorites">Favoriler <span class="wishlist-count">(0)</span>
               </a>
             </li>
             <li class="d-none d-lg-block">
@@ -358,7 +360,7 @@
               </a>
             </li>
             <li class="d-lg-none">
-              <a href="#" class="mx-2">
+              <a href="#" class="mx-2" data-bs-toggle="offcanvas" data-bs-target="#offcanvasFavorites">
                 <svg width="24" height="24" viewBox="0 0 24 24">
                   <use xlink:href="#heart"></use>
                 </svg>
@@ -570,7 +572,7 @@
           <div class="col-md-4">
             <div class="cat-item image-zoom-effect">
               <div class="image-holder">
-              <a href="makyaj-rehber.html"></a>
+              <a href="makyaj-rehber.html">
                   <img src="images/makyajipucları.png" alt="Makyaj İpuçları" class="product-image img-fluid">
                 </a>
               </div>
@@ -584,7 +586,7 @@
           <div class="col-md-4">
             <div class="cat-item image-zoom-effect">
               <div class="image-holder">
-              <a href="cilt-bakim-rutini.html"></a>
+              <a href="cilt-bakim-rutini.html">
                   <img src="images/ciltbakımrutini.png" alt="categories" class="product-image img-fluid">
                 </a>
               </div>
@@ -598,7 +600,7 @@
           <div class="col-md-4">
             <div class="cat-item image-zoom-effect">
               <div class="image-holder">
-                <a href="sac-bakim-onerileri.html"></a>
+                <a href="sac-bakim-onerileri.html">
                   <img src="images/sacbakımoneri.png" alt="Saç Bakım Önerileri" class="product-image img-fluid">
                 </a>
               </div>
@@ -625,7 +627,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder position-relative">
-                <a href="gunes-kremi.html"></a>
+                <a href="gunes-kremi.html">
                   <img src="images/guneskremi.png" alt="Güneş Kremi" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -645,7 +647,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder position-relative">
-              <a href="maskara.html"></a>
+              <a href="maskara.html">
                   <img src="images/maskara.png" alt="categories" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -665,7 +667,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder position-relative">
-               <a href="yuz-serumu.html"></a>
+               <a href="yuz-serumu.html">
                   <img src="images/yuzserumu.png" alt="C Vitamini Yüz Serumu " class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -717,7 +719,7 @@
                   <h5 class="text-uppercase fs-5 mt-3">
                     <a href="index.html">Dudak Parlatıcısı</a>
                   </h5>
-                  <a href="#" class="text-decoration-none" data-after="Sepete Ekle "><span>255 TL</span></a>
+                  <a href="#" class="text-decoration-none" data-after="Sepete Ekle"><span>255 TL</span></a>
                 </div>
               </div>
             </div>
@@ -772,7 +774,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-                <a href="urun-detay.html?urun=allik"></a>
+                <a href="urun-detay.html?urun=allik">
                   <img src="images/likitallik.png" alt="Likit Allık " class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -784,7 +786,7 @@
                   <h5 class="text-uppercase fs-5 mt-3">
                     <a href="urun-detay.html?urun=allik">Likit Allık</a>
                   </h5>
-                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle "><span>280 TL</span></a>
+                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle"><span>280 TL</span></a>
                 </div>
               </div>
             </div>
@@ -792,7 +794,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-                <a href="urun-detay.html?urun=ruj"></a>
+                <a href="urun-detay.html?urun=ruj">
                   <img src="images/matruj.png" alt="Kadife Mat Ruj" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -812,7 +814,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-                <a href="urun-detay.html?urun=parfum"></a>
+                <a href="urun-detay.html?urun=parfum">
                   <img src="images/kadinparfum.png" alt="Kadın Parfümü" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -832,7 +834,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-                <a href="urun-detay.html?urun=sacyagi"></a>
+                <a href="urun-detay.html?urun=sacyagi">
                   <img src="images/sacbakimyagi.png" alt="Saç Bakım Yağı" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -844,7 +846,7 @@
                   <h5 class="text-uppercase fs-5 mt-3">
                    <a href="urun-detay.html?urun=sacyagi">Saç Bakım Yağı</a>
                   </h5>
-                  <a href="index.html" class="text-decoration-none" data-after="Add to cart"><span>420 TL</span></a>
+                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle"><span>420 TL</span></a>
                 </div>
               </div>
             </div>
@@ -852,7 +854,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-                <a href="urun-detay.html?urun=temizleme"></a>
+                <a href="urun-detay.html?urun=temizleme">
                   <img src="images/makyajtemizleme.png" alt="Makyaj Temizleme Suyu" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -872,7 +874,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-                <a href="urun-detay.html?urun=firca"></a>
+                <a href="urun-detay.html?urun=firca">
                   <img src="images/fircaseti.png" alt="Makyaj Fırça Seti" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -965,7 +967,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-               <a href="urun-detay.html?urun=fondoten"></a>
+               <a href="urun-detay.html?urun=fondoten">
                   <img src="images/fondoten.png" alt="Fondöten" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -977,7 +979,7 @@
                   <h5 class="text-uppercase fs-5 mt-3">
                    <a href="urun-detay.html?urun=fondoten">Fondöten</a>
                   </h5>
-                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle "><span>480 TL</span></a>
+                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle"><span>480 TL</span></a>
                 </div>
               </div>
             </div>
@@ -985,7 +987,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-                <a href="urun-detay.html?urun=farpaleti"></a>
+                <a href="urun-detay.html?urun=farpaleti">
                   <img src="images/farpaleti.png" alt="Far Paleti" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -997,7 +999,7 @@
                   <h5 class="text-uppercase fs-5 mt-3">
                     <a href="urun-detay.html?urun=farpaleti">Far Paleti</a>
                   </h5>
-                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle "><span>650 TL</span></a>
+                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle"><span>650 TL</span></a>
                 </div>
               </div>
             </div>
@@ -1005,7 +1007,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-              <a href="urun-detay.html?urun=kassabitleyici"></a>
+              <a href="urun-detay.html?urun=kassabitleyici">
                   <img src="images/kassabitleyici.png" alt="Kaş Sabitleyici" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -1025,7 +1027,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-                <a href="urun-detay.html?urun=sabitleyicisprey"></a>
+                <a href="urun-detay.html?urun=sabitleyicisprey">
                   <img src="images/sabitleyicisprey.png" alt="Makyaj Sabitleyici Sprey" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -1037,7 +1039,7 @@
                   <h5 class="text-uppercase fs-5 mt-3">
                    <a href="urun-detay.html?urun=sabitleyicisprey">Makyaj Sabitleyici Sprey</a>
                   </h5>
-                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle "><span>390 TL</span></a>
+                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle"><span>390 TL</span></a>
                 </div>
               </div>
             </div>
@@ -1045,7 +1047,7 @@
           <div class="swiper-slide">
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder">
-               <a href="urun-detay.html?urun=bronzer"></a>
+               <a href="urun-detay.html?urun=bronzer">
                   <img src="images/bronzer.png " alt="Bronzer" class="product-image img-fluid">
                 </a>
                 <a href="index.html" class="btn-icon btn-wishlist">
@@ -1057,7 +1059,7 @@
                   <h5 class="text-uppercase fs-5 mt-3">
                    <a href="urun-detay.html?urun=bronzer">Bronzer</a>
                   </h5>
-                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle "><span>420 TL</span></a>
+                  <a href="index.html" class="text-decoration-none" data-after="Sepete Ekle"><span>420 TL</span></a>
                 </div>
               </div>
             </div>
@@ -1273,16 +1275,16 @@
                 <a href="index.html" class="item-anchor">Ana Sayfa</a>
               </li>
               <li class="menu-item">
-                <a href="index.html" class="item-anchor">Hakkımızda</a>
+                <a href="hakkimizda.html" class="item-anchor">Hakkımızda</a>
               </li>
               <li class="menu-item">
-                <a href="blog.html" class="item-anchor">Ürünler</a>
+             <a href="index.html#new-arrival" class="item-anchor">Ürünler</a>
               </li>
               <li class="menu-item">
-                <a href="styles.html" class="item-anchor">Kampanyalar</a>
+               <a href="kampanyalar.html" class="item-anchor">Kampanyalar</a>
               </li>
               <li class="menu-item">
-                <a href="#" class="item-anchor">İletişim</a>
+               <a href="iletisim.html" class="item-anchor">İletişim</a>
               </li>
             </ul>
           </div>
@@ -1292,22 +1294,22 @@
             <h5 class="widget-title text-uppercase mb-4">Müşteri Hizmetleri</h5>
             <ul class="menu-list list-unstyled text-uppercase border-animation-left fs-6">
               <li class="menu-item">
-                <a href="#" class="item-anchor">Sipariş Takibi</a>
+               <a href="siparis-takibi.html" class="item-anchor">Sipariş Takibi</a>
               </li>
               <li class="menu-item">
-                <a href="#" class="item-anchor">İade ve Değişim</a>
+                <a href="iade-degisim.html" class="item-anchor">İade ve Değişim</a>
               </li>
               <li class="menu-item">
-                <a href="#" class="item-anchor">Kargo ve Teslimat</a>
+             <a href="kargo-teslimat.html" class="item-anchor">Kargo ve Teslimat</a>
               </li>
               <li class="menu-item">
-                <a href="#" class="item-anchor">Bize Ulaşın</a>
+                <a href="iletisim.html" class="item-anchor">Bize Ulaşın</a>
               </li>
               <li class="menu-item">
-                <a href="#" class="item-anchor">Ödeme Seçenekleri</a>
+                <a href="odeme-secenekleri.html" class="item-anchor">Ödeme Seçenekleri</a>
               </li>
               <li class="menu-item">
-                <a href="index.html" class="item-anchor">Sıkça Sorulan Sorular</a>
+                <a href="sss.html" class="item-anchor">Sıkça Sorulan Sorular</a>
               </li>
             </ul>
           </div>
@@ -1317,6 +1319,8 @@
             <h5 class="widget-title text-uppercase mb-4">İletişim</h5>
             <p> Soru ve önerileriniz için bize ulaşabilirsiniz  </p>
             <p>E-posta: info@lumebeauty.example </p>
+            <p>Adres: Örnek Mahallesi, Güzellik Sokak No: 10, İzmit/Kocaeli (Temsili)</p>
+            <p>Telefon: 0262 XXX XX XX</p>
             <p>Yardıma mı ihtiyacınız var? Sizlere destek olmaktan mutluluk duyarız</p>
           </div>
         </div>
@@ -1342,7 +1346,7 @@
   Tasarım: <a href="https://templatesjungle.com">TemplatesJungle</a>
   | <a href="https://themewagon.com">ThemeWagon</a>
 </p>
-            
+       <p>Web Sitesi Tasarımcısı: Gözel Kuliyeva</p>      
           </div>
         </div>
       </div>
@@ -1356,6 +1360,57 @@
     crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
   <script src="js/script.min.js"></script>
+<script>
+(() => {
+  function oku(anahtar) {
+    try { const x = JSON.parse(localStorage.getItem(anahtar)); return Array.isArray(x) ? x : []; } catch { return []; }
+  }
+  let sepet = oku('lumeSepet');
+  let favoriler = oku('lumeFavoriler');
+  const liste = document.querySelector('#offcanvasCart .list-group');
+  const favListe = document.getElementById('favoriteList');
+  function satir(liste, metin, sil) {
+    const li = document.createElement('li');
+    li.className = 'list-group-item d-flex justify-content-between align-items-center gap-2';
+    const span = document.createElement('span'); span.textContent = metin; li.append(span);
+    if (sil) { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn btn-sm btn-outline-dark'; b.textContent = 'Sil'; b.onclick = sil; li.append(b); }
+    liste.append(li);
+  }
+  function guncelle() {
+    localStorage.setItem('lumeSepet', JSON.stringify(sepet));
+    localStorage.setItem('lumeFavoriler', JSON.stringify(favoriler));
+    document.querySelectorAll('.cart-count').forEach(x => x.textContent = '(' + sepet.length + ')');
+    document.querySelectorAll('.wishlist-count').forEach(x => x.textContent = '(' + favoriler.length + ')');
+    document.querySelector('#offcanvasCart .badge').textContent = sepet.length;
+    liste.replaceChildren(); favListe.replaceChildren();
+    if (!sepet.length) satir(liste, 'Sepetiniz boş.');
+    sepet.forEach((u,i) => satir(liste, u.isim + ' — ' + u.fiyat, () => { sepet.splice(i,1); guncelle(); }));
+    satir(liste, 'Toplam: ' + sepet.reduce((t,u) => t + (parseFloat(u.fiyat) || 0), 0) + ' TL');
+    if (!favoriler.length) satir(favListe, 'Favorileriniz boş.');
+    favoriler.forEach((u,i) => satir(favListe, u, () => { favoriler.splice(i,1); guncelle(); }));
+    document.querySelectorAll('.product-item .btn-wishlist').forEach(b => {
+      const isim = b.closest('.product-item').querySelector('.product-content h5')?.textContent.trim();
+      const aktif = favoriler.includes(isim);
+      b.style.setProperty('color', aktif ? 'red' : '', aktif ? 'important' : '');
+      b.style.backgroundColor = aktif ? '#ffd6d6' : '';
+      b.setAttribute('aria-pressed', String(aktif));
+    });
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.btn-wishlist, [data-after="Sepete Ekle"]');
+    const kart = b?.closest('.product-item');
+    const isim = kart?.querySelector('.product-content h5')?.textContent.trim();
+    if (!isim) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    if (b.classList.contains('btn-wishlist')) {
+      favoriler = favoriler.includes(isim) ? favoriler.filter(x => x !== isim) : [...favoriler, isim];
+    } else {
+      sepet.push({isim, fiyat: b.querySelector('span').textContent.trim()});
+    }
+    guncelle();
+  }, true);
+  guncelle();
+})();
+</script>
 </body>
-
 </html>
